@@ -16,9 +16,9 @@
   ; Verified on every PR and push by .github/workflows/dogfood-gate.yml
   ; (`canon-lockstep` job).
   (canon
-    :version "2.1.2"
-    :criteria-sha256 "6a5aa8857bd0d0d58ef48827938ca17c251b6b854dacf59d306388d61694d82a"
-    :gates-sha256 "e70efd2f53c9445e30da4baf770366f04a4a84ffd844a01426e587e565b53e6a"
+    :version "2.2.2"
+    :criteria-sha256 "1da09910551dd6499234895734a80fbe0a26202d3d2fa3a10186cd5eacc88ae5"
+    :gates-sha256 "54610111427ff2a2bffc7eba15da7dd1fa770a0fcf57ff43b23704170c1d8b1e"
     :lockstep-since "2026-10-21"
     :order "spine-adopts-then-canon-releases")
 
